@@ -1,0 +1,57 @@
+/* Variáveis globais de cores */
+:root {
+  --cor-fundo: #01080E;
+  --cor-principal: #0B0D20;
+  --cor-secundaria: #212333;
+  --cor-destaque: #2BDEFD;
+  --cor-texto: #D7F9FF;
+}
+
+/* Estilização geral do corpo da página */
+body {
+  background-color: var(--cor-fundo);
+  color: var(--cor-texto);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* Container central da aplicação */
+.caixa-principal {
+  background-color: var(--cor-principal);
+  width: 90%;
+  max-width: 600px;
+  text-align: center;
+  padding: 20px;
+}
+
+/* Título principal do projeto */
+h1 {
+  color: var(--cor-destaque);
+}
+
+/* Container dos botões de alternativas */
+.caixa-alternativas {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+/* Estilo padrão dos botões */
+button {
+  background-color: var(--cor-principal);
+  color: var(--cor-destaque);
+  border: none;
+  border-radius: 15px;
+  padding: 15px;
+  transition: background-color 0.3s;
+  cursor: pointer;
+}
+
+/* Efeito ao passar o mouse sobre o botão */
+button:hover {
+  background-color: var(--cor-destaque);
+  color: var(--cor-secundaria);
+}
